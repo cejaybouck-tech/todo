@@ -1,4 +1,4 @@
-VERY OVERLY SIMPLE HARD TO USE BUT TOTALLY FUNCTIONAL TODO LIST
+VERY OVERLY SIMPLE AND HARD TO USE BUT TOTALLY FUNCTIONAL TODO LIST APPLICATION
 
 This program will allow you to create your very own todo list within a command line.
 it conveniently saves your tasks in the Tasks.json file.
