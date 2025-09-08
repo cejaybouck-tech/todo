@@ -1,0 +1,20 @@
+# Go executable
+todo
+todo.exe
+
+# Generated task file
+tasks.json
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor or IDE files
+.vscode/
+.idea/
+
+# macOS-specific
+.DS_Store
